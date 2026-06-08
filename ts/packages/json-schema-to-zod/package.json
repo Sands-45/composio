@@ -33,7 +33,7 @@
     "@types/node": "^24.0.1",
     "tsup": "^8.4.0",
     "typescript": "^5.8.3",
-    "vitest": "^3.1.4"
+    "vitest": "^3.2.6"
   },
   "dependencies": {
     "@types/json-schema": "^7.0.15",
